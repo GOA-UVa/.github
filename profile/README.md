@@ -1,35 +1,18 @@
 # Grupo de Óptica Atmosférica (GOA-UVa)
 ### Atmospheric Optics Group – Universidad de Valladolid
 
-**Welcome to the GOA-UVa GitHub organisation.**
-This repository hosts software, data-analysis tools, instrument calibration scripts, and other resources developed and maintained by the GOA research group.
-
----
-
-## About GOA-UVa
-The Grupo de Óptica Atmosférica (GOA-UVa) was founded in 1996 at the Universidad de Valladolid.
-GOA-UVa is a Recognised Research Group (GIR) of the university since 2000, and has been acknowledged as a Consolidated Research Unit (“Unidad de Investigación Consolidada”) by the Junta de Castilla y León.
-The group focuses on the study of atmospheric components, especially aerosols, using optical methods (spectral radiometry, in-situ optical instrumentation, active & passive remote sensing).
-GOA-UVa hosts a calibration facility for optical instrumentation (photometers) and is part of the AERONET‑Europe Central Facility.
-Learn more at [https://goa.uva.es](https://goa.uva.es).
-
----
-
-## Mission & Scope
-Our mission is to enable high-quality research, instrumentation and software in atmospheric optics, in particular:
-- Characterisation of aerosols, clouds and other atmospheric constituents via optical techniques
-- Calibration and validation of optical measurement instrumentation
-- Development and maintenance of software models and analysis pipelines
-- Training of graduate, master’s and PhD students in atmospheric optics and remote sensing
-- Collaboration with national and international networks and infrastructures (e.g., ACTRIS, AERONET)
-
----
+This organisation hosts software, data-analysis tools, instrument calibration scripts, and other resources developed and maintained by the GOA research group.
+Learn more about us at [goa.uva.es](https://goa.uva.es).
 
 ## What you’ll find here
-Within this organisation you will find:
-- **Calibration**: Code and documentation for calibration of sun/sky/lunar photometers, etc
-- **Models & Analysis**: Software models (for example the *SSolar-GOA* model) and data-analysis pipelines used by GOA-UVa
-- **Instrument Drivers**: Scripts to interface with optical instrumentation used by the group
-- **Research Data Tools**: Utilities, notebooks or workflows for processing aerosol optical depth, in-situ measurements, remote-sensing data
-- **Documentation**: Guides, tutorials, notebooks, and best-practice recommendations for using our tools
-- **Community Projects**: Shared libraries, open-source contributions relevant to atmospheric optics
+- **Models**:
+  - ☀️ [*SSolar-GOA*](https://github.com/GOA-UVa/SSolar-GOA): Physical, fast, efficient, and accurate spectral radiative transfer model to estimate the spectral
+    components of solar radiation at the surface level in the solar spectral range, from 300 to 2600 nm.
+  - 🌙 [*rimopy*](https://github.com/GOA-UVa/rimopy): Python implementation of RIMO, a lunar irradiance model for night-time aerosol optical depth (AOD) retrieval from lunar photometry.
+- **Data acquisition**:
+  - 🌧️🌡️[*meteostation*](https://github.com/GOA-UVa/meteostation): Software tool for retrieving, storing and plotting data from Thies Clima meteorological stations.
+    Designed specifically for use with the Thies Clima Clima Sensor US (part number 4.920x.x0.00x)
+  - 📡☀️[*pyrano*](https://github.com/GOA-UVa/pyrano): Lightweight utility for reading solar radiometer data and sending it to a central database, with built-in plot generation.
+  - 📟❄️[*apogeo*](https://github.com/GOA-UVa/apogeo): Support software for acquiring and handling measurements from a CR300 datalogger operating with a dual-radiometer setup at the Marambio Antarctic base.
+- **Instrument control and drivers**:
+  - ⚙️🔭[*solys2*](https://github.com/GOA-UVa/solys2): Python interface for controlling Kipp & Zonen Solys 2 solar tracker.
